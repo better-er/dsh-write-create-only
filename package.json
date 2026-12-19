@@ -6,6 +6,7 @@
     "node": ">=26.3.1"
   },
   "description": "「DSH·write 仅创建」：write 只允许创建新文件，目标已存在时在工具执行前直接拒绝并提示改用 edit，全局所有会话生效，防止模型用 write 整体覆写已有内容。纯 host 端 dsh 插件。",
+  "homepage": "https://space.bilibili.com/497200545",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -19,7 +20,10 @@
     "type": "git",
     "url": "git+https://github.com/better-er/dsh-write-create-only.git"
   },
-  "author": "betterer",
+  "author": {
+    "name": "better-er",
+    "url": "https://github.com/better-er"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
