@@ -67,8 +67,8 @@ pnpm build        # 产出 lib/index.js
 node scripts/smoke.mjs   # 无运行时冒烟验证：5 项断言覆盖拦截/放行/容错
 ```
 
-## License
+## 许可
 
-[MIT](./LICENSE)
+本项目采用 [MITNC-1.0](./LICENSE)，允许修改、分发和商用。授权范围不包括 Anthropic 及第 2 条列明的其他主体。
 
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
